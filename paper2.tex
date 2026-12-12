@@ -1,10 +1,18 @@
-\documentclass[twocolumn,10pt]{article}
-\usepackage[utf8]{inputenc}
-\usepackage{amsmath,amssymb,graphicx,geometry}
-\geometry{margin=0.75in}
-\title{\textbf{Solving the JWST Early-Galaxy Tension Without Dark Matter via Cosmological Evolution of Critical Acceleration $a_0(z) = cH(z)/(2\pi)$ in Computational Complexity Gravity}}
-\author{K. Nagata\\ \small Independent Researcher, Japan}
+\documentclass[10pt,twocolumn]{article}
+\usepackage[margin=1.8cm]{geometry}
+\usepackage{amsmath,amssymb,graphicx}
+\title{Cosmological Evolution of the Bounded Holographic Threshold $a_0(z) = cH(z)/(2\pi)$ in Scalar CCG 2.0 (v1.1.0)}
+\author{K. Nagata}
 \date{December 2026}
-\begin{document}\maketitle
-\begin{abstract}Recent JWST spectroscopic observations reveal massive galaxies at $z = 10.6$--$14.3$, challenging $\Lambda$CDM. Extending Paper~I (Nagata 2026, \texttt{DOI: 10.5281/zenodo.25059222}) with zero free parameters and $\Omega_{\mathrm{CDM}} = 0$, $a_0(z) = cH(z)/(2\pi)$ yields a median $1.275\times$ earlier structural maturity at $z=12$ across 500 audits, explaining all six JWST galaxies.\end{abstract}
-\section{Introduction}Spectroscopic JWST galaxies at $z > 10$ (JADES-GS-z14-0, GN-z11) challenge $\Lambda$CDM assembly timelines. Paper~I established a $+5.77\sigma$ isotropic phase transition in Gaia DR4 wide binaries at $a_0 = cH_0/(2\pi)$. Here we evaluate $a_0(z) = cH(z)/(2\pi)$.\section{Cosmological Framework}With $\Omega_{\mathrm{CDM}} = 0$, $\Omega_b = 0.0493$, and $\Omega_\Lambda = 1 - \Omega_b - \Omega_r$, $a_0(z) = cH(z)/(2\pi) = a_0(0)\,E(z)$ with zero free parameters.\section{Results}Across 500 audits, 100.0\% remained stable ($G_{\mathrm{eff}} \ge G$) with median $D_{\mathrm{CCG}}(12)/D_{\Lambda\mathrm{CDM}}(12) = 1.275\times$.\begin{figure}[ht]\centering\includegraphics[width=\columnwidth]{fig1_ccg_early_universe_jwst.png}\caption{JWST galaxies vs. Pure CCG.}\end{figure}\begin{figure}[ht]\centering\includegraphics[width=\columnwidth]{fig2_500case_audit_distribution.png}\caption{500-scenario audit distribution.}\end{figure}\section{Discussion}Full 3D CMB Boltzmann integration and relativistic Bullet Cluster dynamics remain priorities for Paper~III.\begin{thebibliography}{9}\bibitem{Nagata2026} Nagata, K. 2026, Zenodo, \texttt{DOI: 10.5281/zenodo.25059222}.\bibitem{Carniani2024} Carniani, S., et al. 2024, \textit{Nature}, 633, 318.\end{thebibliography}\end{document}
+\begin{document}
+\maketitle
+\begin{abstract}
+This v1.1.0 erratum aligns Paper II with the Lorentz-invariant scalar law of Paper I (DOI: 10.5281/zenodo.25059222), saturating at $\Gamma_{th} = 4/3$ below $a_0(z) = cH(z)/(2\pi)$ with $\Omega_{CDM} = 0$. Replacing the unbounded v1.0.0 factor ($D(0)/D_{\Lambda\mathrm{CDM}}(0) = 21.128\times$ at fixed $A_s$) yields $1.035\times$ at fixed $A_s$, with fiducial $z = 12$ growth ratios of $1.184\times$ ($z = 0$ norm) and $1.226\times$ (fixed $A_s$). Across 500 scenarios, median $z = 12$ ratios are $1.188\times$ ($1.148\times$--$1.278\times$) and $1.213\times$ ($1.159\times$--$1.250\times$), reaching 6/6 JWST galaxies in 50.0\% of fixed-$A_s$ audits.
+\end{abstract}
+\section{Unified Bounded Law}
+We adopt $G_{\mathrm{eff}}/G_N = 1 + \frac{1}{3}(1 - e^{-1/\sqrt{x}})$ with $x = g_b(z)/a_0(z)$ in a flat baryonic background ($\Omega_b = 0.0493$, $\Omega_r = 9.2\times 10^{-5}$, $\Omega_\Lambda = 1 - \Omega_b - \Omega_r$).
+\begin{figure}[t]\centering\includegraphics[width=\linewidth]{fig1_ccg_early_universe_jwst.png}\caption{JWST galaxies ($z=10.6$--$14.3$) vs. bounded scalar CCG 2.0.}\end{figure}
+\begin{figure}[t]\centering\includegraphics[width=\linewidth]{fig2_500case_audit_distribution.png}\caption{500-scenario $z=12$ maturity ratio distribution.}\end{figure}
+\section{Open Frontiers}
+Consistent with Paper I, $\theta(x)$ is purely scalar. Full 3D Boltzmann CMB integration and nonlinear merging-cluster lensing remain future work.
+\end{document}
