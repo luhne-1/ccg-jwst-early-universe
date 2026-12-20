@@ -25,6 +25,6 @@ This repository provides the linear growth integration and Monte Carlo audit scr
 ## CCG 2.0 Series Overview (Complete 5-Paper Framework)
 1. **Paper I (Sub-Parsec / *Gaia* DR4):** `10.5281/zenodo.25240680`
 2. **Paper II (High-$z$ / *JWST*):** `10.5281/zenodo.25129480`
-3. **Paper III (Unified Action & SPARC Halos):** `10.5281/zenodo.25293044`
-4. **Paper IV (Statistical Mechanics & Data Collapse):** `10.5281/zenodo.25332629`
-5. **Paper V (CMB Boltzmann Verification, v1.1.0):** `10.5281/zenodo.25412851`
+3. **Paper III (Unified Action & SPARC Halos):** `10.5281/zenodo.25446297`
+4. **Paper IV (Statistical Mechanics & Data Collapse):** `10.5281/zenodo.25451469`
+5. **Paper V (CMB Boltzmann Verification, v1.1.0):** `10.5281/zenodo.25436594`
