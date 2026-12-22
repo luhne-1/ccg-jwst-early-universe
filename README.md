@@ -23,8 +23,8 @@ This repository provides the linear growth integration and Monte Carlo audit scr
 2. Run the verification and figure generation script: `python3 reproduce_paper2.py`
 
 ## CCG 2.0 Series Overview (Complete 5-Paper Framework)
-1. **Paper I (Sub-Parsec / *Gaia* DR4):** `10.5281/zenodo.25240680`
-2. **Paper II (High-$z$ / *JWST*):** `10.5281/zenodo.25129480`
-3. **Paper III (Unified Action & SPARC Halos):** `10.5281/zenodo.25446297`
-4. **Paper IV (Statistical Mechanics & Data Collapse):** `10.5281/zenodo.25451469`
+1. **Paper I (Sub-Parsec / *Gaia* DR4, v1.1.0):** `10.5281/zenodo.25240680`
+2. **Paper II (High-$z$ / *JWST*, v1.1.0):** `10.5281/zenodo.25129480`
+3. **Paper III (Unified Action & SPARC Halos, v1.2.0):** `10.5281/zenodo.25446297`
+4. **Paper IV (Statistical Mechanics & Data Collapse, v1.3.0):** `10.5281/zenodo.25523350`
 5. **Paper V (CMB Boltzmann Verification, v1.1.0):** `10.5281/zenodo.25436594`
