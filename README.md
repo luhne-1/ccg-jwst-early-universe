@@ -26,7 +26,7 @@ This repository provides the linear growth integration and Monte Carlo audit scr
 1. **Paper I (Sub-Parsec / *Gaia* DR4, v1.1.0):** `10.5281/zenodo.25240680`
 2. **Paper II (High-$z$ / *JWST*, v1.1.0):** `10.5281/zenodo.25129480`
 3. **Paper III (Unified Action & SPARC Halos, v1.2.0):** `10.5281/zenodo.25446297`
-4. **Paper IV (Statistical Mechanics & Data Collapse, v1.3.0):** `10.5281/zenodo.25523350`
+4. **Paper IV (Statistical Mechanics & Data Collapse, v14.1):** `10.5281/zenodo.25332628`
 5. **Paper V (CMB Boltzmann Verification, v1.1.0):** `10.5281/zenodo.25436594`
 
 ## AI Assistance & Transparency Disclosure
