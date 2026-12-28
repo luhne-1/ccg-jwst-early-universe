@@ -1,9 +1,9 @@
-# CCG 2.0 Paper II: Cosmological Evolution of the Bounded Holographic Threshold $a_0(z) = cH(z)/(2\pi)$ [v1.1.0 Erratum]
+# CCG 2.0 Paper II: Cosmological Evolution of the Bounded Holographic Threshold $a_0(z) = cH(z)/(2\pi)$ [v1.1.1]
 
-Official reproducibility repository for **Paper II (v1.1.0 Erratum)** (*K. Nagata, 2026*).  
-**Official Zenodo DOI:** `10.5281/zenodo.25129480`
+Official reproducibility repository for **Paper II (v1.1.1)** (*K. Nagata, 2026*).  
+**Official Zenodo Concept DOI:** `10.5281/zenodo.25097900`
 
-## Overview & v1.1.0 Erratum Summary
+## Overview & v1.1.1 Summary
 This repository provides the linear growth integration and Monte Carlo audit scripts testing bounded scalar **Computational Complexity Gravity 2.0 (CCG 2.0)** against high-redshift *JWST* galaxies ($z = 10.6\text{--}14.3$).
 
 * **Bounded Holographic Saturation ($\Gamma_{\mathrm{th}} = 4/3$):** Corrects the v1.0.0 unbounded enhancement factor ($D(0)/D_{\Lambda\mathrm{CDM}}(0) = 21.128\times$ at fixed $A_s$) by enforcing the physical $4 \to 3$ dimensional saturation floor $\Gamma_{\mathrm{th}} = 4/3$, bringing late-time linear growth into agreement with $\Lambda\mathrm{CDM}$ ($D(0)/D_{\Lambda\mathrm{CDM}}(0) = 1.035\times$).
@@ -22,12 +22,12 @@ This repository provides the linear growth integration and Monte Carlo audit scr
 1. Install dependencies: `pip install numpy scipy matplotlib`
 2. Run the verification and figure generation script: `python3 reproduce_paper2.py`
 
-## CCG 2.0 Series Overview (Complete 5-Paper Framework)
-1. **Paper I (Sub-Parsec / *Gaia* DR4, v1.1.0):** `10.5281/zenodo.25240680`
-2. **Paper II (High-$z$ / *JWST*, v1.1.0):** `10.5281/zenodo.25129480`
-3. **Paper III (Unified Action & SPARC Halos, v1.2.0):** `10.5281/zenodo.25446297`
-4. **Paper IV (Statistical Mechanics & Data Collapse, v14.1):** `10.5281/zenodo.25332628`
-5. **Paper V (CMB Boltzmann Verification, v1.1.0):** `10.5281/zenodo.25436594`
+## CCG 2.0 Series Overview (Complete 5-Paper Framework — Concept DOIs)
+1. **Paper I (Sub-Parsec / *Gaia* DR4, v1.2.0):** `10.5281/zenodo.25059221`
+2. **Paper II (High-$z$ / *JWST*, v1.1.1):** `10.5281/zenodo.25097900`
+3. **Paper III (Unified Action & SPARC Halos, v1.2.0):** `10.5281/zenodo.25293043`
+4. **Paper IV (Statistical Mechanics & Data Collapse, v1.4.1):** `10.5281/zenodo.25332628`
+5. **Paper V (CMB Boltzmann Verification, v1.1.0):** `10.5281/zenodo.25412850`
 
 ## AI Assistance & Transparency Disclosure
 
