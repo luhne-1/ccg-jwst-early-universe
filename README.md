@@ -19,15 +19,17 @@ This repository provides the continuous nonlinear spherical collapse ODE integra
 * **Figure 2:** Distribution of pure gravitational halo mass enhancement ratios $M_{\mathrm{CCG}} / M_{\Lambda\mathrm{CDM}}$ at $z = 12$ across the 500-scenario zero-parameter audit.
 
 ## Reproducibility
+
 1. Install dependencies: `pip install numpy matplotlib`
 2. Run the verification and figure generation script: `python3 reproduce_paper2.py`
 
-## CCG 2.0 Series Overview (Complete 5-Paper Framework — Concept DOIs)
-1. **Paper I (Sub-Parsec / *Gaia* DR4):** `10.5281/zenodo.25059221`
-2. **Paper II (High-$z$ / *JWST*):** `10.5281/zenodo.25097900`
-3. **Paper III (Unified Action & SPARC Halos):** `10.5281/zenodo.25293043`
-4. **Paper IV (Statistical Mechanics & Data Collapse):** `10.5281/zenodo.25332628`
-5. **Paper V (CMB Boltzmann Verification):** `10.5281/zenodo.25412850`
+## The CCG 2.0 Pentalogy
+
+* **Paper I (*Gaia* DR4 Wide Binaries):** https://github.com/luhne-1/gaia-dr4-wide-binaries-ccg | Concept DOI: `10.5281/zenodo.25059221`
+* **Paper II (JWST High-$z$ Early Galaxies):** https://github.com/luhne-1/ccg-jwst-early-universe | Concept DOI: `10.5281/zenodo.25097900`
+* **Paper III (Unified SPARC Halos, KiDS-1000 & DESI DR1):** https://github.com/luhne-1/ccg-unified-sparc-halos | Concept DOI: `10.5281/zenodo.25293043`
+* **Paper IV (Statistical-Mechanical & Edge-Mode Origin — This Repo):** https://github.com/luhne-1/ccg-statistical-mechanics-universality | Concept DOI: `10.5281/zenodo.25332628`
+* **Paper V (Full-Sky CMB Boltzmann Verification in `CLASS`):** https://github.com/luhne-1/ccg2-cmb-boltzmann-paper5 | Concept DOI: `10.5281/zenodo.25412850`
 
 ## AI Assistance & Transparency Disclosure
 
