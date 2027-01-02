@@ -23,11 +23,11 @@ This repository provides the continuous nonlinear spherical collapse ODE integra
 2. Run the verification and figure generation script: `python3 reproduce_paper2.py`
 
 ## CCG 2.0 Series Overview (Complete 5-Paper Framework — Concept DOIs)
-1. **Paper I (Sub-Parsec / *Gaia* DR4, v1.2.0):** `10.5281/zenodo.25059221`
-2. **Paper II (High-$z$ / *JWST*, v1.2.0):** `10.5281/zenodo.25097900`
-3. **Paper III (Unified Action & SPARC Halos, v1.2.1):** `10.5281/zenodo.25293043`
-4. **Paper IV (Statistical Mechanics & Data Collapse, v1.4.2):** `10.5281/zenodo.25332628`
-5. **Paper V (CMB Boltzmann Verification, v1.1.1):** `10.5281/zenodo.25412850`
+1. **Paper I (Sub-Parsec / *Gaia* DR4):** `10.5281/zenodo.25059221`
+2. **Paper II (High-$z$ / *JWST*):** `10.5281/zenodo.25097900`
+3. **Paper III (Unified Action & SPARC Halos):** `10.5281/zenodo.25293043`
+4. **Paper IV (Statistical Mechanics & Data Collapse):** `10.5281/zenodo.25332628`
+5. **Paper V (CMB Boltzmann Verification):** `10.5281/zenodo.25412850`
 
 ## AI Assistance & Transparency Disclosure
 
